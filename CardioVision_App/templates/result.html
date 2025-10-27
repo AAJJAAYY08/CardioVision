@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Result - CardioVision</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>Prediction Result</h1>
+  {% if prediction == 0 %}
+    <h2 class="low">💖 Low Risk</h2>
+  {% else %}
+    <h2 class="high">⚠️ High Risk</h2>
+  {% endif %}
+  <p>{{ prescription }}</p>
+  <a href="/">Back</a>
+</div>
+</body>
+</html>

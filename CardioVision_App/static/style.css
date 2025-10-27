@@ -1,0 +1,8 @@
+body { font-family: Arial; background:#f2f6ff; }
+.container { max-width:600px; margin:40px auto; background:white; padding:20px; border-radius:10px; box-shadow:0 0 10px #ccc; }
+h1 { color:#004080; }
+label { display:block; margin-top:10px; }
+input { width:100%; padding:8px; border:1px solid #ccc; border-radius:5px; }
+button { margin-top:20px; padding:10px 20px; background:#0078d7; color:white; border:none; border-radius:8px; cursor:pointer; }
+.low { color:green; }
+.high { color:red; }

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CardioVision</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>CardioVision</h1>
+  <p>Machine Learning approach for Cardiovascular Risks</p>
+  <form action="/predict" method="post">
+    {% for col in columns %}
+      <label>{{col}}</label>
+      <input type="text" name="{{col}}" placeholder="Median={{medians.get(col, '')}}">
+    {% endfor %}
+    <button type="submit">Predict</button>
+  </form>
+</div>
+</body>
+</html>
